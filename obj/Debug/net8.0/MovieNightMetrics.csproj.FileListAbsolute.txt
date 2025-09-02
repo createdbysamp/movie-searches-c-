@@ -1,0 +1,14 @@
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/obj/Debug/net8.0/MovieNightMetrics.GeneratedMSBuildEditorConfig.editorconfig
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/obj/Debug/net8.0/MovieNightMetrics.AssemblyInfoInputs.cache
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/obj/Debug/net8.0/MovieNightMetrics.AssemblyInfo.cs
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/obj/Debug/net8.0/MovieNightMetrics.csproj.CoreCompileInputs.cache
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/bin/Debug/net8.0/MovieNightMetrics
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/bin/Debug/net8.0/MovieNightMetrics.deps.json
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/bin/Debug/net8.0/MovieNightMetrics.runtimeconfig.json
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/bin/Debug/net8.0/MovieNightMetrics.dll
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/bin/Debug/net8.0/MovieNightMetrics.pdb
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/obj/Debug/net8.0/MovieNightMetrics.dll
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/obj/Debug/net8.0/refint/MovieNightMetrics.dll
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/obj/Debug/net8.0/MovieNightMetrics.pdb
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/obj/Debug/net8.0/MovieNightMetrics.genruntimeconfig.cache
+/Users/peezyg/Desktop/LINQ/MovieNightMetrics/obj/Debug/net8.0/ref/MovieNightMetrics.dll
